@@ -1,0 +1,13 @@
+# Không bao giờ đẩy file ROM bản quyền hoặc file tải tạm lên GitHub
+*.sfc
+*.smc
+*.fig
+*.swc
+*.rom
+*.srm
+*.state*
+*.zip
+*.7z
+*.rar
+.DS_Store
+Thumbs.db
