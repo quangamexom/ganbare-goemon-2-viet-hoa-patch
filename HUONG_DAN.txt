@@ -1,0 +1,40 @@
+================================================================
+   VIỆT HÓA GANBARE GOEMON 2 (SNES) — HƯỚNG DẪN NHANH
+   Thực hiện bởi: Quán Game Xóm
+================================================================
+
+CHỈ CẦN 3 BƯỚC SIÊU ĐƠN GIẢN (WINDOWS):
+
+  Bước 1: Giải nén toàn bộ thư mục này ra ngoài (đừng bấm chạy
+          trực tiếp bên trong file .zip).
+
+  Bước 2: Tải file game gốc SNES bản Nhật:
+          "Ganbare Goemon 2 - Kiteretsu Shougun Magginesu (Japan)"
+          (đuôi .sfc, .smc hoặc để nguyên .zip đều được)
+          rồi copy thả vào CHUNG THƯ MỤC với file này.
+          * Lưu ý: Bạn cũng có thể dùng bản đã dịch tiếng Anh v3.
+
+  Bước 3: Bấm đúp chuột vào:
+          >>> BAM_VAO_DAY_DE_VIET_HOA.bat <<<
+
+          Chờ 1 giây sẽ tự tạo ra file mới:
+          >>> Goemon2_Tieng_Viet.sfc <<<
+
+CÁCH CHƠI:
+  - Mở giả lập SNES (Snes9x, Mesen, RetroArch...)
+  - Chọn mở file Goemon2_Tieng_Viet.sfc vừa tạo.
+  - Mẹo nhỏ: Chơi mới từ đầu, không nạp file lưu nhanh (save-state)
+    của bản Nhật/Anh cũ để chữ hiển thị chuẩn đẹp nhất.
+
+CHƠI TRÊN ĐIỆN THOẠI / MACBOOK (KHÔNG DÙNG WINDOWS):
+  1. Vào web: https://www.marcrobledo.com/RomPatcher.js/
+  2. Dòng ROM file: chọn file game gốc bản Nhật.
+  3. Dòng Patch file: chọn data\Goemon2_VI_from_JP.ips
+  4. Bấm Apply patch rồi tải game tiếng Việt về chơi!
+
+----------------------------------------------------------------
+Credit:
+- Việt hóa & công cụ 1-Click: Quán Game Xóm
+- Nền bản dịch tiếng Anh: DDSTranslation, Tom & FlashPV
+- Trò chơi gốc: Konami
+================================================================
